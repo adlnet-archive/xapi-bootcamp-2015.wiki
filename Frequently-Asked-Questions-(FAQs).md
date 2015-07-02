@@ -23,6 +23,9 @@ Day 2 will also include an all-day *xAPI Collaboration Room*: a place to bring y
 ###Who is this event for?
 Anyone interested in using learning technology for designing or building new learning experiences.
 
+###How much does this all cost?
+**Nothing.** We couldn't take your money if we wanted to.
+
 ###How do I register?
 If you are reading this before July 13th, 2015, you can register to attend the xAPI Bootcamp 2015 [here](https://www.eventbrite.com/e/xapi-bootcamp-2015-tickets-16750389867).
 
