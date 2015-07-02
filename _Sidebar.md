@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/adlnet/xapi-bootcamp-2015/wiki)
 * Frequently Asked Questions
   * What is this?
   * Where is it?
