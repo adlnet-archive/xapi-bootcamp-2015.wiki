@@ -1,5 +1,5 @@
 * [Home](https://github.com/adlnet/xapi-bootcamp-2015/wiki)
-* Frequently Asked Questions
+* [Frequently Asked Questions (FAQs)](https://github.com/adlnet/xapi-bootcamp-2015/wiki/Frequently-Asked-Questions-(FAQs))
   * What is this?
   * Where is it?
   * How do I get there?
