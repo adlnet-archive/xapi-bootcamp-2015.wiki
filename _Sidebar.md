@@ -9,5 +9,5 @@
   * Where can I find food/lodging?
   * Are there any virtual attendance options?
 * Schedules
-* Day 1 (Tuesday, July 14, 2015)
-* Day 2 (Wednesday, July 15, 2015)
+  * Day 1 (Tuesday, July 14, 2015)
+  * Day 2 (Wednesday, July 15, 2015)
