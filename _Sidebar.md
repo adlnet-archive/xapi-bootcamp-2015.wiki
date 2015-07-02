@@ -9,6 +9,6 @@
   * [How do I register?](https://github.com/adlnet/xapi-bootcamp-2015/wiki/Frequently-Asked-Questions-(FAQs)#how-do-i-register)
   * [Where can I find food/lodging?](https://github.com/adlnet/xapi-bootcamp-2015/wiki/Frequently-Asked-Questions-(FAQs)#where-can-i-find-foodlodging)
   * [Are there any virtual attendance options?](https://github.com/adlnet/xapi-bootcamp-2015/wiki/Frequently-Asked-Questions-(FAQs)#are-there-any-virtual-attendance-options)
-* Schedules
+* [Schedules](https://github.com/adlnet/xapi-bootcamp-2015/wiki/Schedules)
   * Tuesday, July 14, 2015
   * Wednesday, July 15, 2015
