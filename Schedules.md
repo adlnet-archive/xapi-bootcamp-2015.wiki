@@ -11,15 +11,15 @@ Time (ET) | Presentation Sessions | Presenter(s)
 0830 - 0845 | Welcome & Opening Remarks | [Craig Wiggins](https://www.linkedin.com/in/craigwiggins) ([ADL](https://www.adlnet.gov))
 0845 - 0915 | xAPI Vocabulary Update & Working Group Progress | [Jason Haag](https://www.linkedin.com/in/jasonhaag) ([ADL](https://www.adlnet.gov))
 0915 - 0930 | cmi5 | [Andy Johnson](https://www.linkedin.com/pub/andy-johnson/36/768/50) ([ADL](https://www.adlnet.gov))
-0930 - 0945 | Open Badges + xAPI | Andrew Downes (Rustici)
-0945 - 1000 | Social Collaboration xAPI Community of Practice | Adity Gandhi (IBM)
-1000 - 1015 | Simulation xAPI Community of Practice | Anthony Altieri (Red Cross)
-1015 - 1045 | eBooks + xAPI | John Costa, Data Trippers (RePubIt) 
-1045 - 1115 | Yet’s xAPI LRS Scalability and Security | Shelly Blake-Plock + Team Yet (Yet Analytics)
+0930 - 0945 | Open Badges + xAPI | Andrew Downes ([Rustici](http://rusticisoftware.com/))
+0945 - 1000 | Social Collaboration xAPI Community of Practice | Adity Gandhi ([IBM](http://www.ibm.com/us/en/))
+1000 - 1015 | Simulation xAPI Community of Practice | Anthony Altieri ([Red Cross](http://www.redcross.org/))
+1015 - 1045 | eBooks + xAPI | John Costa ([RePubIT](http://repubit.com/)) 
+1045 - 1115 | Yet’s xAPI LRS Scalability and Security | Shelly Blake-Plock + Team Yet(i) ([Yet Analytics](http://www.yetanalytics.com/))
 1115 - 1145 | SharePoint + xAPI | Patrick Selby, Team Wink
-1145 - 1200 | MedBiquitous – xAPI and Health Professions Education | Valerie Smothers (MedBiquitous)
+1145 - 1200 | MedBiquitous – xAPI and Health Professions Education | Valerie Smothers ([MedBiquitous](http://www.medbiq.org/))
 1200 - 1300 | LUNCH | nobody. go eat.
-1300 - 1330 | Across System Learning Environment & Dashboard Design | Jessie Chuang (Classroom Aid) + Roger Hu (???)
+1300 - 1330 | Across System Learning Environment & Dashboard Design | [Jessie Chuang](https://www.linkedin.com/in/jessiec) ([Classroom Aid](http://classroom-aid.com/)) + Roger Hu
 1330 - 1400 | LRS ‘Traffic Cop’ | Kirby Bell (IBM)
 1400 - 1415 | Video xAPI Community of Practice | Pankaj Agrawal (Next Software Solutions)
 1415 - 1445 | Transmedia + Cybersecurity | Brant Biskup, Digital Citizens
