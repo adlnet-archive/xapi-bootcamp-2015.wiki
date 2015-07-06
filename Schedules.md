@@ -38,11 +38,11 @@ Time (ET) | Presentation Sessions | Presenter(s)
 1145 - 1200 | MedBiquitous – xAPI and Health Professions Education | [Valerie Smothers](https://www.linkedin.com/pub/valerie-smothers/0/b75/5b) ([MedBiquitous](http://www.medbiq.org/))
 1200 - 1300 | **LUNCH** | nobody. *go eat.*
 1300 - 1330 | Across System Learning Environment & Dashboard Design | [Jessie Chuang](https://www.linkedin.com/in/jessiec) ([Classroom Aid](http://classroom-aid.com/)) + Roger Hu
-1330 - 1400 | LRS ‘Traffic Cop’ | Kirby Bell ([IBM](http://www.ibm.com/en-us/))
+1330 - 1400 | LRS ‘Traffic Cop’ | [Kirby Bell](https://www.linkedin.com/pub/kirby-bell/9/920/585) ([Outstart](http://www.outstart.com/))
 1400 - 1415 | Video xAPI Community of Practice | [Pankaj Agrawal](https://np.linkedin.com/in/liveaspankaj) ([Next Software Solutions](http://www.nextsoftwaresolutions.com/))
 1415 - 1445 | Transmedia + Cybersecurity | [Brant Biskup](https://www.linkedin.com/pub/brant-biskup/b0/a69/547) ([Tech TY](http://www.techty.com/))
 1445 - 1515 | xAPI + Internet of Things | [Megan Torrance](https://www.linkedin.com/in/megantorrance) ([Torrance Learning](http://www.torrancelearning.com/))
-1515 - 1545 | Gamification + xAPI | Harvey Singh (Instancy)
+1515 - 1545 | Gamification + xAPI | [Harvey Singh](https://www.linkedin.com/in/harveysingh01) (Instancy)[http://www.instancy.com/]
 1545 - 1615 | Augmented Reality + xAPI | [Jayfus Doswell](https://www.linkedin.com/pub/jayfus-doswell/19/191/301) ([Juxtopia](http://www.juxtopia.com/)) + [Scott Parker](https://www.linkedin.com/pub/scott-parker/1/924/a5) ([Apple](https://www.apple.com/))
 1615 - 1645 | Improving educational framework via xAPI | [Jonathan Kevan](https://www.linkedin.com/pub/jon-kevan/2/21b/a41) ([University of Hawai'i](https://manoa.hawaii.edu/))
 
