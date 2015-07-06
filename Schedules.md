@@ -46,5 +46,14 @@ Time (ET) | Presentation Sessions | Presenter(s)
 1545 - 1615 | Augmented Reality + xAPI | [Jayfus Doswell](https://www.linkedin.com/pub/jayfus-doswell/19/191/301) ([Juxtopia](http://www.juxtopia.com/)) + [Scott Parker](https://www.linkedin.com/pub/scott-parker/1/924/a5) ([Apple](https://www.apple.com/))
 1615 - 1645 | Improving educational framework via xAPI | [Jonathan Kevan](https://www.linkedin.com/pub/jon-kevan/2/21b/a41) ([University of Hawai'i](https://manoa.hawaii.edu/))
 
+####xAPI Collaboration Room
+
+Time (ET) | ADL xAPI experts on hand
+--- |:---:
+0830 - 1015 | [Tom Creighton](https://www.linkedin.com/pub/tom-creighton/16/9b7/14) + [Lou Wolford](https://www.linkedin.com/pub/lou-wolford/42/747/623)
+1015 - 1200 | [Andy Johnson](https://www.linkedin.com/pub/andy-johnson/36/768/50) + [Jono Poltrack](https://www.linkedin.com/pub/jonathan-poltrack/5/872/321)
+1300 - 1445 | [Tom Creighton](https://www.linkedin.com/pub/tom-creighton/16/9b7/14) + [Jono Poltrack](https://www.linkedin.com/pub/jonathan-poltrack/5/872/321)
+1445 - 1645 | [Lou Wolford](https://www.linkedin.com/pub/lou-wolford/42/747/623) + [Andy Johnson](https://www.linkedin.com/pub/andy-johnson/36/768/50)
+
 
   
