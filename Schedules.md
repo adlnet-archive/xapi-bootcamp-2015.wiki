@@ -1,6 +1,24 @@
 ###Tuesday, July 14, 2015
 
-coming soon!
+####[Introduction to the Experience API (xAPI)](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Introduction%20to%20the%20Experience%20API)
+Time (ET) | Presentations | Presenter(s)
+--- |:---|:---:
+0830 - 0845 | Welcome & Opening Remarks | [Dr Sae Schatz](https://www.linkedin.com/in/saeschatz) ([ADL](https://www.adlnet.gov))
+0845 - 0900 | ADl Training & Learning Architecture (TLA) | [Jono Poltrack](https://www.linkedin.com/pub/jonathan-poltrack/5/872/321) ([ADL](https://www.adlnet.gov))
+0900 - 0915 | Experience API (xAPI) - what it is, why we did it, what's happening now | [Andy Johnson](https://www.linkedin.com/pub/andy-johnson/36/768/50) ([ADL](https://www.adlnet.gov))
+0915 - 0930 | Experience API Community | [Craig Wiggins](https://www.linkedin.com/in/craigwiggins), [Jason Haag](https://www.linkedin.com/in/jasonhaag) ([ADL](https://www.adlnet.gov))
+
+####xAPI Workshops
+Time (ET) | Track One (Developer) | Track Two (Designer)
+--- |:---|:---
+0945 - 1000 | [The ADL LRS](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/The%20ADL%20LRS) | [cmi5](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/cmi5)
+1000 - 1115 | [Intro to Developing Web-Based xAPI Content](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Introduction%20to%20Developing%20Web-Based%20xAPI%20Content) | [Starting from SCORM: A Beginner's Guide](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Starting%20from%20SCORM%20-%20A%20Beginner's%20Guide)
+1115 - 1230 | [Starting from SCORM: A Developer’s Guide](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Starting%20from%20SCORM%20-%20A%20Developer's%20Guide) | [xAPI Statements for non-Developers](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/xAPI%20Statements%20for%20non-Developers)
+1230 - 1400 | **LUNCH** | **LUNCH**
+1400 - 1515 | [xAPI in a Virtual World Environment](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/xAPI%20in%20a%20Virtual%20Environment) | [Designing an xAPI Learning Activity with cmi5](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Designing%20an%20xAPI%20Learning%20Activity)
+1515 - 1630 | [xAPI Data Visualization + Dashboards](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/xAPI%20Data%20Visualization%20%2B%20Dashboards) | [xAPI + Learning Analytics](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/xAPI%20%2B%20Learning%20Analytics)
+1630 - 1650 | [Talking to Decision Makers about xAPI](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Talking%20to%20Decision%20Makers%20about%20xAPI)
+1650 - 1700 | Closing Remarks
 
 ###Wednesday, July 15, 2015
 
