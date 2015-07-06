@@ -37,7 +37,7 @@ Time (ET) | Presentation Sessions | Presenter(s)
 1115 - 1145 | SharePoint + xAPI | [Patrick Selby](https://www.linkedin.com/in/patrickselby) ([LexisNexis](http://www.lexisnexis.com/risk/))
 1145 - 1200 | MedBiquitous – xAPI and Health Professions Education | [Valerie Smothers](https://www.linkedin.com/pub/valerie-smothers/0/b75/5b) ([MedBiquitous](http://www.medbiq.org/))
 1200 - 1300 | **LUNCH** | nobody. *go eat.*
-1300 - 1330 | Across System Learning Environment & Dashboard Design | [Jessie Chuang](https://www.linkedin.com/in/jessiec) ([Classroom Aid](http://classroom-aid.com/)) + Roger Hu
+1300 - 1330 | Across System Learning Environment & Dashboard Design | [Jessie Chuang](https://www.linkedin.com/in/jessiec) ([Classroom Aid](http://classroom-aid.com/)) + [Roger Hu](https://tw.linkedin.com/pub/roger-hu/56/286/697) [(Institute for Information Industry)](http://web.iii.org.tw/)
 1330 - 1400 | LRS ‘Traffic Cop’ | [Kirby Bell](https://www.linkedin.com/pub/kirby-bell/9/920/585) ([Outstart](http://www.outstart.com/))
 1400 - 1415 | Video xAPI Community of Practice | [Pankaj Agrawal](https://np.linkedin.com/in/liveaspankaj) ([Next Software Solutions](http://www.nextsoftwaresolutions.com/))
 1415 - 1445 | Transmedia + Cybersecurity | [Brant Biskup](https://www.linkedin.com/pub/brant-biskup/b0/a69/547) ([Tech TY](http://www.techty.com/))
