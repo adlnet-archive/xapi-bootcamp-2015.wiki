@@ -17,8 +17,8 @@ Time (ET) | Track One (Developer) | Track Two (Designer)
 1230 - 1400 | **LUNCH** | **LUNCH**
 1400 - 1515 | [xAPI in a Virtual World Environment](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/xAPI%20in%20a%20Virtual%20Environment) | [Designing an xAPI Learning Activity with cmi5](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Designing%20an%20xAPI%20Learning%20Activity)
 1515 - 1630 | [xAPI Data Visualization + Dashboards](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/xAPI%20Data%20Visualization%20%2B%20Dashboards) | [xAPI + Learning Analytics](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/xAPI%20%2B%20Learning%20Analytics)
-1630 - 1650 | [Talking to Decision Makers about xAPI](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Talking%20to%20Decision%20Makers%20about%20xAPI)
-1650 - 1700 | Closing Remarks
+1630 - 1650 | [Talking to Decision Makers about xAPI](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Talking%20to%20Decision%20Makers%20about%20xAPI) | n/a
+1650 - 1700 | Closing Remarks | Closing Remarks
 
 ###Wednesday, July 15, 2015
 
