@@ -3,10 +3,10 @@
 ####[Introduction to the Experience API (xAPI)](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Introduction%20to%20the%20Experience%20API)
 Time (ET) | Presentations | Presenter(s)
 --- |:---|:---:
-0830 - 0845 | Welcome & Opening Remarks | [Dr Sae Schatz](https://www.linkedin.com/in/saeschatz) ([ADL](https://www.adlnet.gov))
-0845 - 0900 | ADl Training & Learning Architecture (TLA) | [Jono Poltrack](https://www.linkedin.com/pub/jonathan-poltrack/5/872/321) ([ADL](https://www.adlnet.gov))
-0900 - 0915 | Experience API (xAPI) - what it is, why we did it, what's happening now | [Andy Johnson](https://www.linkedin.com/pub/andy-johnson/36/768/50) ([ADL](https://www.adlnet.gov))
-0915 - 0930 | Experience API Community | [Craig Wiggins](https://www.linkedin.com/in/craigwiggins), [Jason Haag](https://www.linkedin.com/in/jasonhaag) ([ADL](https://www.adlnet.gov))
+0830 - 0845 | Welcome & Opening Remarks | [Dr Sae Schatz](https://www.linkedin.com/in/saeschatz) - [ADL](https://www.adlnet.gov)
+0845 - 0900 | ADl Training & Learning Architecture (TLA) | [Jono Poltrack](https://www.linkedin.com/pub/jonathan-poltrack/5/872/321) - [ADL](https://www.adlnet.gov)
+0900 - 0915 | Experience API (xAPI) - what it is, why we did it, what's happening now | [Andy Johnson](https://www.linkedin.com/pub/andy-johnson/36/768/50) - [ADL](https://www.adlnet.gov)
+0915 - 0930 | Experience API Community | [Craig Wiggins](https://www.linkedin.com/in/craigwiggins), [Jason Haag](https://www.linkedin.com/in/jasonhaag) - [ADL](https://www.adlnet.gov)
 
 ####xAPI Workshops
 Time (ET) | Track One (Developer) | Track Two (Designer)
@@ -26,25 +26,25 @@ Time (ET) | Track One (Developer) | Track Two (Designer)
 
 Time (ET) | Presentation Sessions | Presenter(s)
 --- |:---|:---:
-0830 - 0845 | Welcome & Opening Remarks | [Craig Wiggins](https://www.linkedin.com/in/craigwiggins) ([ADL](https://www.adlnet.gov))
-0845 - 0915 | xAPI Vocabulary Update & Working Group Progress | [Jason Haag](https://www.linkedin.com/in/jasonhaag) ([ADL](https://www.adlnet.gov))
-0915 - 0930 | cmi5 | [Andy Johnson](https://www.linkedin.com/pub/andy-johnson/36/768/50) ([ADL](https://www.adlnet.gov))
-0930 - 0945 | Open Badges + xAPI | [Andrew Downes](https://uk.linkedin.com/pub/andrew-downes/38/104/2b6) ([Rustici](http://rusticisoftware.com/))
-0945 - 1000 | Social Collaboration xAPI Community of Practice | [Adity Gandhi](https://www.linkedin.com/in/adityv) ([IBM](http://www.ibm.com/us/en/))
-1000 - 1015 | Simulation xAPI Community of Practice | [Anthony Altieri](https://www.linkedin.com/pub/anthony-altieri/7/935/b72) ([American Red Cross](http://www.redcross.org/))
-1015 - 1045 | eBooks + xAPI | [John Costa](https://www.linkedin.com/in/johnbcosta1) ([RePubIT](http://repubit.com/)) 
-1045 - 1115 | Yet’s xAPI LRS Scalability and Security | [Shelly Blake-Plock](https://www.linkedin.com/in/sblakeplock) + Team Yet(i) ([Yet Analytics](http://www.yetanalytics.com/))
-1115 - 1145 | SharePoint + xAPI | [Dan Sirucek](https://www.linkedin.com/pub/dan-sirucek/a/68a/530) ([Anthem](http://www.antheminc.com/))
-1145 - 1200 | MedBiquitous – xAPI and Health Professions Education | [Valerie Smothers](https://www.linkedin.com/pub/valerie-smothers/0/b75/5b) ([MedBiquitous](http://www.medbiq.org/))
+0830 - 0845 | Welcome & Opening Remarks | [Craig Wiggins](https://www.linkedin.com/in/craigwiggins) - [ADL](https://www.adlnet.gov)
+0845 - 0915 | xAPI Vocabulary Update & Working Group Progress | [Jason Haag](https://www.linkedin.com/in/jasonhaag) - [ADL](https://www.adlnet.gov)
+0915 - 0930 | cmi5 | [Andy Johnson](https://www.linkedin.com/pub/andy-johnson/36/768/50) - [ADL](https://www.adlnet.gov)
+0930 - 0945 | Open Badges + xAPI | [Andrew Downes](https://uk.linkedin.com/pub/andrew-downes/38/104/2b6) - Team Digital Citizens
+0945 - 1000 | Social Collaboration xAPI Community of Practice | [Adity Gandhi](https://www.linkedin.com/in/adityv) - Team Babel Fish
+1000 - 1015 | Simulation xAPI Community of Practice | [Anthony Altieri](https://www.linkedin.com/pub/anthony-altieri/7/935/b72) - Team xAP-Arrr
+1015 - 1045 | eBooks + xAPI | [John Costa](https://www.linkedin.com/in/johnbcosta1) - Team Data Trippers
+1045 - 1115 | Yet’s xAPI LRS Scalability and Security | [Shelly Blake-Plock](https://www.linkedin.com/in/sblakeplock) + Team Yet(i)
+1115 - 1145 | SharePoint + xAPI | [Dan Sirucek](https://www.linkedin.com/pub/dan-sirucek/a/68a/530) - Team Wink
+1145 - 1200 | MedBiquitous – xAPI and Health Professions Education | [Valerie Smothers](https://www.linkedin.com/pub/valerie-smothers/0/b75/5b) - MedBiquitous xAPI Interest Group
 1200 - 1300 | **LUNCH** | nobody. *go eat.*
-1300 - 1330 | Across System Learning Environment & Dashboard Design | [Jessie Chuang](https://www.linkedin.com/in/jessiec) ([Classroom Aid](http://classroom-aid.com/)) + [Roger Hu](https://tw.linkedin.com/pub/roger-hu/56/286/697) [(Institute for Information Industry)](http://web.iii.org.tw/)
-1330 - 1400 | LRS ‘Traffic Cop’ | [Kirby Bell](https://www.linkedin.com/pub/kirby-bell/9/920/585) ([Outstart](http://www.outstart.com/))
-1400 - 1415 | Video xAPI Community of Practice | [Pankaj Agrawal](https://np.linkedin.com/in/liveaspankaj) ([Next Software Solutions](http://www.nextsoftwaresolutions.com/))
-1415 - 1445 | Transmedia + Cybersecurity | [Brant Biskup](https://www.linkedin.com/pub/brant-biskup/b0/a69/547) ([Tech TY](http://www.techty.com/))
-1445 - 1515 | xAPI + Internet of Things | [Megan Torrance](https://www.linkedin.com/in/megantorrance) ([Torrance Learning](http://www.torrancelearning.com/))
-1515 - 1545 | Gamification + xAPI | [Harvey Singh](https://www.linkedin.com/in/harveysingh01) [(Instancy)](http://www.instancy.com/)
-1545 - 1615 | Augmented Reality + xAPI | [Jayfus Doswell](https://www.linkedin.com/pub/jayfus-doswell/19/191/301) ([Juxtopia](http://www.juxtopia.com/)) + [Scott Parker](https://www.linkedin.com/pub/scott-parker/1/924/a5) ([Apple](https://www.apple.com/))
-1615 - 1645 | Improving educational framework via xAPI | [Jonathan Kevan](https://www.linkedin.com/pub/jon-kevan/2/21b/a41) ([University of Hawai'i](https://manoa.hawaii.edu/))
+1300 - 1330 | Across System Learning Environment & Dashboard Design | [Jessie Chuang](https://www.linkedin.com/in/jessiec) + [Roger Hu](https://tw.linkedin.com/pub/roger-hu/56/286/697) - Team Across X
+1330 - 1400 | LRS ‘Traffic Cop’ | [Kirby Bell](https://www.linkedin.com/pub/kirby-bell/9/920/585) - Team Babel Fish
+1400 - 1415 | Video xAPI Community of Practice | [Pankaj Agrawal](https://np.linkedin.com/in/liveaspankaj) - xAPI Video CoP
+1415 - 1445 | Transmedia + Cybersecurity | [Brant Biskup](https://www.linkedin.com/pub/brant-biskup/b0/a69/547) - Team Digital Citizens
+1445 - 1515 | xAPI + Internet of Things | [Megan Torrance](https://www.linkedin.com/in/megantorrance) - Team xAPI Gnome
+1515 - 1545 | Gamification + xAPI | [Harvey Singh](https://www.linkedin.com/in/harveysingh01) - Team Instancy
+1545 - 1615 | Augmented Reality + xAPI | [Jayfus Doswell](https://www.linkedin.com/pub/jayfus-doswell/19/191/301)  + [Scott Parker](https://www.linkedin.com/pub/scott-parker/1/924/a5) - Team Def(initive) Jux(topia)
+1615 - 1645 | Improving educational framework via xAPI | [Jonathan Kevan](https://www.linkedin.com/pub/jon-kevan/2/21b/a41) - Team DCDC
 
 ####xAPI Collaboration Room
 
