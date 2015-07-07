@@ -34,7 +34,7 @@ Time (ET) | Presentation Sessions | Presenter(s)
 1000 - 1015 | Simulation xAPI Community of Practice | [Anthony Altieri](https://www.linkedin.com/pub/anthony-altieri/7/935/b72) ([American Red Cross](http://www.redcross.org/))
 1015 - 1045 | eBooks + xAPI | [John Costa](https://www.linkedin.com/in/johnbcosta1) ([RePubIT](http://repubit.com/)) 
 1045 - 1115 | Yet’s xAPI LRS Scalability and Security | [Shelly Blake-Plock](https://www.linkedin.com/in/sblakeplock) + Team Yet(i) ([Yet Analytics](http://www.yetanalytics.com/))
-1115 - 1145 | SharePoint + xAPI | [Patrick Selby](https://www.linkedin.com/in/patrickselby) ([LexisNexis](http://www.lexisnexis.com/risk/))
+1115 - 1145 | SharePoint + xAPI | [Dan Sirucek](https://www.linkedin.com/pub/dan-sirucek/a/68a/530) ([Anthem](http://www.antheminc.com/))
 1145 - 1200 | MedBiquitous – xAPI and Health Professions Education | [Valerie Smothers](https://www.linkedin.com/pub/valerie-smothers/0/b75/5b) ([MedBiquitous](http://www.medbiq.org/))
 1200 - 1300 | **LUNCH** | nobody. *go eat.*
 1300 - 1330 | Across System Learning Environment & Dashboard Design | [Jessie Chuang](https://www.linkedin.com/in/jessiec) ([Classroom Aid](http://classroom-aid.com/)) + [Roger Hu](https://tw.linkedin.com/pub/roger-hu/56/286/697) [(Institute for Information Industry)](http://web.iii.org.tw/)
