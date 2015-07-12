@@ -34,7 +34,7 @@ Time (ET) | Presentation Sessions | Presenter(s)
 1000 - 1015 | Simulation xAPI Community of Practice | [Anthony Altieri](https://www.linkedin.com/pub/anthony-altieri/7/935/b72) - Team xAP-Arrr
 1015 - 1045 | eBooks + xAPI | [John Costa](https://www.linkedin.com/in/johnbcosta1) - Team Data Trippers
 1045 - 1115 | Yet’s xAPI LRS Scalability and Security | [Shelly Blake-Plock](https://www.linkedin.com/in/sblakeplock) + Team Yet(i)
-1115 - 1145 | SharePoint + xAPI | [Dan Sirucek](https://www.linkedin.com/pub/dan-sirucek/a/68a/530) + Megan Schultz - [**Team Wink**](https://github.com/adlnet/team-wink)
+1115 - 1145 | xAPI + Informal Learning in the Workplace | [Dan Sirucek](https://www.linkedin.com/pub/dan-sirucek/a/68a/530) + Megan Schultz - [**Team Wink**](https://github.com/adlnet/team-wink)
 1145 - 1200 | MedBiquitous – xAPI and Health Professions Education | [Valerie Smothers](https://www.linkedin.com/pub/valerie-smothers/0/b75/5b) - MedBiquitous xAPI Interest Group
 1200 - 1300 | **LUNCH** | nobody. *go eat.*
 1300 - 1330 | Across System Learning Environment & Dashboard Design | [Jessie Chuang](https://www.linkedin.com/in/jessiec) + [Roger Hu](https://tw.linkedin.com/pub/roger-hu/56/286/697) - Team Across X
