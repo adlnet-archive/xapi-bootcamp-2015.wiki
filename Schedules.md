@@ -29,13 +29,13 @@ Time (ET) | Presentation Sessions | Presenter(s)
 0830 - 0845 | Welcome & Opening Remarks | [Craig Wiggins](https://www.linkedin.com/in/craigwiggins) - [ADL](https://www.adlnet.gov)
 0845 - 0915 | xAPI Vocabulary Update & Working Group Progress | [Jason Haag](https://www.linkedin.com/in/jasonhaag) - [ADL](https://www.adlnet.gov)
 0915 - 0930 | cmi5 | [Andy Johnson](https://www.linkedin.com/pub/andy-johnson/36/768/50) - [ADL](https://www.adlnet.gov)
-0930 - 0945 | Open Badges + xAPI | [Andrew Downes](https://uk.linkedin.com/pub/andrew-downes/38/104/2b6) - Team Digital Citizens
+0930 - 0945 | Tin Badges / Open Can | [Andrew Downes](https://uk.linkedin.com/pub/andrew-downes/38/104/2b6) - Team Digital Citizens
 0945 - 1000 | Social Collaboration xAPI Community of Practice | [Adity Gandhi](https://www.linkedin.com/in/adityv) - Team Babel Fish
 1000 - 1015 | Simulation xAPI Community of Practice | [Anthony Altieri](https://www.linkedin.com/pub/anthony-altieri/7/935/b72) - Team xAP-Arrr
 1015 - 1045 | eBooks + xAPI | [John Costa](https://www.linkedin.com/in/johnbcosta1) - Team Data Trippers
 1045 - 1115 | Yet’s xAPI LRS Scalability and Security | [Shelly Blake-Plock](https://www.linkedin.com/in/sblakeplock) + Team Yet(i)
 1115 - 1145 | xAPI + Informal Learning in the Workplace | [Dan Sirucek](https://www.linkedin.com/pub/dan-sirucek/a/68a/530) + Megan Schultz - [**Team Wink**](https://github.com/adlnet/team-wink)
-1145 - 1200 | MedBiquitous – xAPI and Health Professions Education | [Valerie Smothers](https://www.linkedin.com/pub/valerie-smothers/0/b75/5b) - MedBiquitous xAPI Interest Group
+1145 - 1200 | xAPI and Health Professions Education | [Valerie Smothers](https://www.linkedin.com/pub/valerie-smothers/0/b75/5b) - MedBiquitous xAPI Interest Group
 1200 - 1300 | **LUNCH** | nobody. *go eat.*
 1300 - 1330 | Across System Learning Environment & Dashboard Design | [Jessie Chuang](https://www.linkedin.com/in/jessiec) + [Roger Hu](https://tw.linkedin.com/pub/roger-hu/56/286/697) - Team Across X
 1330 - 1400 | LRS ‘Traffic Cop’ | [Kirby Bell](https://www.linkedin.com/pub/kirby-bell/9/920/585) - Team Babel Fish
