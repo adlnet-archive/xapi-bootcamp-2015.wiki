@@ -20,6 +20,10 @@ Time (ET) | Track One (Developer) | Track Two (Designer)
 1630 - 1650 | [Talking to Decision Makers about xAPI](https://github.com/adlnet/xapi-bootcamp-2015/tree/master/Day%20One%20workshops/Talking%20to%20Decision%20Makers%20about%20xAPI) | n/a
 1650 - 1700 | Closing Remarks | Closing Remarks
 
+####Bowling @ [Pinstripes (Georgetown)](http://pinstripes.com/georgetown/)
+1900-???? | The Shops at Georgetown Park | 1064 Wisconsin Ave NW, Washington DC 20007 | 202-625-6500
+
+
 ###Wednesday, July 15, 2015
 
 ####xAPI Design Cohort + xAPI Communities of Practice and Profiles presentations
